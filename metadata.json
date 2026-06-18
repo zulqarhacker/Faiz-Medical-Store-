@@ -1,0 +1,6 @@
+{
+  "name": "Faiz Medical Store",
+  "description": "Pharmacy app for Faiz Medical Store, Ganjdundwara Kasganj. Order medicines, upload prescriptions, track local deliveries, and manage pharmacy stock inventory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
